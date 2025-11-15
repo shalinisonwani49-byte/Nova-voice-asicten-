@@ -1,0 +1,9 @@
+{
+  "name": "Nova Advanced Assistant",
+  "description": "An advanced, real-time, conversational AI assistant powered by the Gemini API. See, hear, and speak with your AI companion.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
